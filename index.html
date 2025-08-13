@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Movie Discovery App</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet" />
+
+  <!-- FontAwesome cho icon -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo"><i class="fas fa-film"></i> Movie Discovery</div>
+    <label class="switch" aria-label="Toggle Dark Mode">
+      <input type="checkbox" id="toggle-dark-mode" />
+      <span class="slider round"></span>
+      <span class="label-text">Dark Mode</span>
+    </label>
+  </header>
+
+  <div class="container">
+    <aside class="sidebar" role="region" aria-label="Sidebar filters">
+      <input
+        type="search"
+        id="search-input"
+        placeholder="🔍 Tìm kiếm phim..."
+        aria-label="Search movies by name"
+        autocomplete="off"
+      />
+      <div id="genre-filters" aria-live="polite" aria-relevant="additions removals">
+        <h3>Thể loại</h3>
+        <!-- Checkbox thể loại -->
+      </div>
+    </aside>
+
+    <main class="main-content" id="movie-list" role="main" aria-live="polite" aria-atomic="true">
+      <!-- Movie cards -->
+    </main>
+  </div>
+
+  <!-- Modal chi tiết phim -->
+  <div id="movie-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-movie-title" aria-describedby="modal-movie-desc">
+    <div class="modal-content">
+      <button class="close-button" id="modal-close" aria-label="Close modal">&times;</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
